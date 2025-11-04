@@ -1,2 +1,2 @@
 # inverter
-xschem and magic layout of inverter
+schematic in xschem and layout in magic of inverter
